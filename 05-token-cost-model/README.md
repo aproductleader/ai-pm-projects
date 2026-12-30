@@ -30,3 +30,6 @@ Reading: moving from a lean small-model design to a large model with rich RAG co
 
 ## Unit-economics framing for leadership
 Report **cost per resolved contact** (total model + review + platform cost ÷ contacts resolved without repeat contact), alongside quality gates from Project 1. A cheaper model that fails Critical evals or doubles repeat contacts is not cheaper.
+
+## Reflection — what I'd do differently at real scale
+Token cost is the visible line; the real economics include review labour, repeat contacts from wrong answers, and complaint handling. I'd report cost per resolved contact with quality gates attached, and re-run this model at every pricing or model change — unit economics expire faster than roadmaps.

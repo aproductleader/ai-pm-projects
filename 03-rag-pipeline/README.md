@@ -1,5 +1,8 @@
 # 03 — RAG Pipeline Spec for a Real Knowledge Base
 
+
+![RAG pipeline diagram](rag-pipeline.svg)
+
 **Knowledge base (example scope):** help-centre articles, tariff terms, billing explainers, smart-meter guides, vulnerability/support scheme pages, complaint process. **Excluded:** customer account data (that comes from account APIs with auth, never from the vector store), internal/commercially sensitive docs, out-of-date PDFs.
 
 ## Pipeline
@@ -35,3 +38,6 @@ User query → rewrite/expand → hybrid retrieve (keyword + vector)
 - **Citation accuracy:** % answers whose cited chunk actually supports the claim (human sample).
 - **No-answer rate** and **wrong-source rate** by topic — a rising no-answer rate usually means content gaps, not model failure.
 - Re-run the labelled set on every chunking/embedding/index change; treat it like a regression suite.
+
+## Reflection — what I'd do differently at real scale
+The bottleneck is never the vector database; it's content ownership. Every source needs a named owner and review date or the index quietly rots. I'd fund content operations as part of the AI business case and report stale-content rate alongside retrieval quality in the same dashboard.

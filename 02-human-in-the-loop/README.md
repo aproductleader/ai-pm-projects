@@ -33,3 +33,6 @@ Escape rate (harmful answers sent unreviewed), trigger precision, median time-to
 
 ## Trade-off I would defend
 Reviewing everything feels safe and kills the business case; reviewing nothing is cheap until the first safety/vulnerability failure. Risk-tiered triggers + a random QA sample is the defensible middle.
+
+## Reflection — what I'd do differently at real scale
+Staffing is the hidden product decision: trigger rates × review minutes becomes a rota, a cost line and a morale question for agents reading distressing chats all day. At scale I'd model reviewer capacity before launch, rotate high-distress queues, and treat reviewer wellbeing as a quality input, not an HR afterthought.

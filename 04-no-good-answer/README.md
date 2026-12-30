@@ -1,5 +1,8 @@
 # 04 — Designing the “No Good Answer Found” Experience
 
+
+![No-good-answer screen mock](no-good-answer-mock.svg)
+
 **Principle:** In energy, a graceful “I don't know, here's your fastest route to a human/source” beats a fluent guess on billing, safety, eligibility or price — every time.
 
 ## When this state fires
@@ -31,3 +34,6 @@
 No-answer rate by topic, human-handoff completion rate, repeat-contact rate after a no-answer, CSAT on failure states specifically (not blended into overall CSAT, where it disappears), and content gaps closed per month from the unanswered-question log.
 
 **Deflection is not the goal. Resolved-without-harm is the goal** — a deflected vulnerable customer who gives up is a failure wearing a good metric.
+
+## Reflection — what I'd do differently at real scale
+Failure UX is where trust is won, but it's the first thing cut under deflection targets. I'd put failure-state CSAT and repeat-contact rate in the launch criteria themselves, so nobody can hit their number by burying the human route.

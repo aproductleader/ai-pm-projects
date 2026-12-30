@@ -29,3 +29,6 @@ Score each response 0/1 on each dimension; a case passes only if all applicable 
 
 ## What this demonstrates
 Eval design, risk-tiering, refusal and vulnerability handling, and a release gate a Group PM can defend to risk, legal and customer teams.
+
+## Reflection — what I'd do differently at real scale
+Start with production failures, not imagination: mine complaints, repeat contacts and agent corrections for the first 100 cases, then keep this synthetic set for the rare-but-critical tail (safety, vulnerability) that production data under-samples. I'd also add inter-rater agreement checks — an eval set two reviewers score differently is measuring the reviewers, not the model.

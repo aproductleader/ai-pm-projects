@@ -1,0 +1,7 @@
+scenario,input_tokens_per_chat,output_tokens_per_chat,input_price_per_1m_usd_illustrative,output_price_per_1m_usd_illustrative,chats_per_month,cost_per_chat_usd,cost_per_month_usd,cost_per_year_usd
+"Small model, lean prompt",1800,250,0.15,0.6,100000,0.00042,42.0,504.0
+"Small model, rich RAG context",3500,350,0.15,0.6,100000,0.000735,73.5,882.0
+"Mid model, rich RAG context",3500,350,2.5,10.0,100000,0.01225,1225.0,14700.0
+"Large model, rich RAG context",3500,350,5.0,15.0,100000,0.02275,2275.0,27300.0
+"Mid model, rich RAG, 1M chats/mo",3500,350,2.5,10.0,1000000,0.01225,12250.0,147000.0
+Routed: 80% small / 20% mid (blended),3500,350,0.62,2.48,100000,0.003038,303.8,3645.6
